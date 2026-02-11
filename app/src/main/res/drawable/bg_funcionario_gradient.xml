@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape>
+            <solid android:color="@color/credtank_surface_alt" />
+        </shape>
+    </item>
+    <item android:gravity="top|right">
+        <shape>
+            <gradient
+                android:type="radial"
+                android:centerX="0.88"
+                android:centerY="0.08"
+                android:gradientRadius="420dp"
+                android:startColor="#33B98CFF"
+                android:endColor="@android:color/transparent" />
+        </shape>
+    </item>
+    <item android:gravity="bottom|left">
+        <shape>
+            <gradient
+                android:type="radial"
+                android:centerX="0.12"
+                android:centerY="0.9"
+                android:gradientRadius="460dp"
+                android:startColor="#332F5BFF"
+                android:endColor="@android:color/transparent" />
+        </shape>
+    </item>
+    <item android:gravity="center">
+        <shape>
+            <gradient
+                android:type="radial"
+                android:centerX="0.52"
+                android:centerY="0.42"
+                android:gradientRadius="320dp"
+                android:startColor="#1F7A1FFF"
+                android:endColor="@android:color/transparent" />
+        </shape>
+    </item>
+</layer-list>

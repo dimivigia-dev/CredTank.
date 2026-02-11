@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="credtank_bg">#F4F5FB</color>
+    <color name="credtank_surface">#FFFFFF</color>
+    <color name="credtank_surface_alt">#F5F3FF</color>
+    <color name="credtank_surface_soft">#EDF0F7</color>
+    <color name="credtank_ink">#16151E</color>
+    <color name="credtank_ink_soft">#252433</color>
+    <color name="credtank_muted">#6C6A7A</color>
+    <color name="credtank_line">#E3E6F0</color>
+    <color name="credtank_line_soft">#EEF0F6</color>
+    <color name="credtank_accent">#7A1FFF</color>
+    <color name="credtank_accent_strong">#5A10C7</color>
+    <color name="credtank_accent_soft">#2E7A1FFF</color>
+    <color name="credtank_accent_glow">#B889FF</color>
+    <color name="credtank_accent_wash">#F2EBFF</color>
+    <color name="credtank_dark">#0D0B16</color>
+    <color name="credtank_mid">#241A3A</color>
+    <color name="credtank_glow">#925BFF</color>
+    <color name="credtank_card">#FBFBFF</color>
+    <color name="credtank_stroke">#E1E5F0</color>
+    <color name="credtank_shadow">#1A000000</color>
+    <color name="credtank_neon_blue">#5AA8FF</color>
+    <color name="credtank_neon_purple">#A96CFF</color>
+    <color name="credtank_neon_teal">#3AE8D0</color>
+    <color name="credtank_success">#36C58D</color>
+    <color name="credtank_warning">#F2A44A</color>
+    <color name="credtank_error">#E05252</color>
+    <color name="purple_200">#BB86FC</color>
+    <color name="purple_700">#3700B3</color>
+    <color name="teal_200">#03DAC5</color>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+</resources>
